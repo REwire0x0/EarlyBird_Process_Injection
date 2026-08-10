@@ -1,0 +1,6 @@
+﻿  EarlyBird.cpp
+  Generating code
+  Previous IPDB and IOBJ mismatch, fall back to full compilation.
+  All 235 functions were compiled because no usable IPDB/IOBJ from previous compilation was found.
+  Finished generating code
+  EarlyBird.vcxproj -> C:\Users\REwire0x0\source\repos\EarlyBird\x64\Release\EarlyBird.exe

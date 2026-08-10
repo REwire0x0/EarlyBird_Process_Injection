@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="EarlyBird/EarlyBird.vcxproj" Id="170a1f21-928e-4206-9d99-28d715299156" />
+</Solution>
