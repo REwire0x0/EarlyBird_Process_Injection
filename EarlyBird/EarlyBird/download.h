@@ -5,7 +5,7 @@
 #include <vector>
 #include <stdexcept>
 
-// Ensure the WinINet library is linked automatically by the linker
+
 #pragma comment(lib, "wininet.lib")
 
 inline std::vector<unsigned char> downloadFile(const std::wstring& url) {
